@@ -4,7 +4,7 @@
   "code": 21,
   "name": "4.3.3",
   "min_version": 17,
-  "published": 1797031903057,
+  "published": 1797032547232,
   "size": 24110026,
   "sha256": "2685e2e040009ec1a3551c077aa6f8b2d645e57214b1ca95686741168a31a126",
   "sources": ["https://github.com/NekoMancer10/netup/releases/download/v4.3.3/", "https://cdn.jsdelivr.net/gh/NekoMancer10/netup-updates@v4.3.3/"],
@@ -33,6 +33,6 @@
     {"name": "netup-21-022.part", "size": 1048576, "sha256": "6e4f48f6597b73cb20a24274683e7ace03db637fa9f15a88fc81c0a4ffd0d550"},
     {"name": "netup-21-023.part", "size": 1041354, "sha256": "d53d615630959cbf4fe9d76987a8a18f8174eb5e69027361b5bd63d8003278e6"}
   ],
-  "notes": "Nekonect 4.3.3: Support the developer button in Settings, small ad banner on Locations and Settings (ads by Adsterra, see PRIVACY.md), DNS through the proxy, security fixes. Replaces 4.3.1, where Tor did not start.",
-  "ads": {"enabled": true, "support": true, "support_url": "https://auctionr.org/4/8777c9e2da63d1218c1b8be774c3d1b4", "refresh_sec": 60, "script_host": "bauval.org", "script_url": "https://bauval.org/22/f01e442fc5be1b248a54d5570c18ba73", "page": "https://nekomancer10.github.io/", "slots": {"locations": "f01e442fc5be1b248a54d5570c18ba73", "settings": "f01e442fc5be1b248a54d5570c18ba73"}}
+  "notes": "",
+  "ads": {"enabled":true,"support":true,"support_url":"https://asiafilm.org/4/e13b4b57352c27f11f449fd7c2fe4771","refresh_sec":60,"script_host":"bauval.org","script_url":"https://bauval.org/22/f01e442fc5be1b248a54d5570c18ba73","page":"https://nekomancer10.github.io/","slots":{"locations":"f01e442fc5be1b248a54d5570c18ba73","settings":"f01e442fc5be1b248a54d5570c18ba73"}}
 }
